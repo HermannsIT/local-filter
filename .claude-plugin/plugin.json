@@ -1,0 +1,9 @@
+{
+  "name": "local-filter",
+  "version": "1.0.0",
+  "description": "Uses a local llama.cpp LLM to pre-filter search results, summarize files, and route to modules before expensive cloud calls. Disable per-project with LOCAL_FILTER: disabled in CLAUDE.md.",
+  "author": {
+    "name": "Hermanns IT-Consulting",
+    "url": "https://github.com/HermannsIT"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "local-filter",
+  "version": "1.0.0",
+  "description": "Local LLM pre-processing for Claude Code: filter search results, summarize files, route to modules before cloud calls.",
+  "keywords": ["pi-package", "pi", "skills", "local-llm", "claude-code", "llama"],
+  "license": "MIT",
+  "author": {
+    "name": "Hermanns IT-Consulting",
+    "url": "https://github.com/HermannsIT"
+  },
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
